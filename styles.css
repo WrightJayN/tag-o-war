@@ -1,0 +1,12 @@
+#up_down{
+    display: flex;
+}
+
+#up #down #reset{
+    font-size: large;
+}
+
+#mousearea{
+    height: 150px;
+    border: 1px dashed grey
+}
